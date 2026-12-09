@@ -669,12 +669,13 @@ strong { font-weight: 600; }
 
 .pricing-after { margin: 28px 0 8px; max-width: 66ch; }
 .note { margin: 0; max-width: 66ch; font-size: 0.9375rem; color: var(--text-2); }
-.pricing-store { margin-top: 28px; }
+.pricing-store { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* Privacy promise: a band in the night colours. */
 
 .band { background: var(--band-bg); color: var(--band-text); }
 .band .section-intro { color: var(--band-text-2); }
+.band-note { margin: -8px 0 20px; max-width: 46rem; color: var(--band-text-2); }
 
 .points {
   list-style: none;
