@@ -135,4 +135,94 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/support.html"/>
   </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/android-privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/fr/android-privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/de/android-privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/es/android-privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/it/android-privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/android-terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-terms.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/fr/android-terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-terms.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/de/android-terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-terms.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/es/android-terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-terms.html"/>
+  </url>
+  <url>
+    <loc>https://norn-studio.github.io/flare/it/android-terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norn-studio.github.io/flare/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://norn-studio.github.io/flare/fr/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://norn-studio.github.io/flare/de/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://norn-studio.github.io/flare/es/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://norn-studio.github.io/flare/it/android-terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norn-studio.github.io/flare/android-terms.html"/>
+  </url>
 </urlset>
